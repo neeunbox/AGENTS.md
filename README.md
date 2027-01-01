@@ -190,13 +190,13 @@ macOS, Linux, Git Bash:
 
 ```sh
 # Claude Code
-mkdir -p ~/.claude && curl -fsSL https://raw.githubusercontent.com/neeunbox/ai-rules/main/AGENTS.md >> ~/.claude/CLAUDE.md
+mkdir -p ~/.claude && curl -fsSL https://raw.githubusercontent.com/neeunbox/AGENTS.md/main/AGENTS.md >> ~/.claude/CLAUDE.md
 # Codex
-mkdir -p ~/.codex && curl -fsSL https://raw.githubusercontent.com/neeunbox/ai-rules/main/AGENTS.md >> ~/.codex/AGENTS.md
+mkdir -p ~/.codex && curl -fsSL https://raw.githubusercontent.com/neeunbox/AGENTS.md/main/AGENTS.md >> ~/.codex/AGENTS.md
 # Gemini
-mkdir -p ~/.gemini && curl -fsSL https://raw.githubusercontent.com/neeunbox/ai-rules/main/AGENTS.md >> ~/.gemini/GEMINI.md
+mkdir -p ~/.gemini && curl -fsSL https://raw.githubusercontent.com/neeunbox/AGENTS.md/main/AGENTS.md >> ~/.gemini/GEMINI.md
 # 지금 프로젝트만 / This project only
-curl -fsSL https://raw.githubusercontent.com/neeunbox/ai-rules/main/AGENTS.md >> AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/neeunbox/AGENTS.md/main/AGENTS.md >> AGENTS.md
 ```
 
 ChatGPT, Claude, Gemini 같은 웹과 앱에서는 `AGENTS.md`의 글을 복사해 맞춤 지침에 붙여 넣으세요.
